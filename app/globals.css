@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@layer components {
+  .field {
+    @apply w-full rounded-md border border-slate-300 bg-white px-2.5 py-2 text-sm text-slate-900 outline-none focus:border-fuchsia-600 focus:ring-2 focus:ring-fuchsia-200;
+  }
+  .btn {
+    @apply rounded-md px-4 py-2.5 text-sm font-semibold transition disabled:cursor-not-allowed disabled:opacity-40;
+  }
+}
